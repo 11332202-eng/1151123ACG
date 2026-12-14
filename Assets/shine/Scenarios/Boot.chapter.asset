@@ -213,9 +213,24 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - CG01
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - CG
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Texture
     type: 1
-    textLength: 150
+    textLength: 161
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 82c92a4d3527aa244a4c9825483e9bff, type: 3}
   - rows:
